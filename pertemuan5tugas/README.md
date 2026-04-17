@@ -1,3 +1,5 @@
+<img width="1894" height="966" alt="Screenshot 2026-04-18 033628" src="https://github.com/user-attachments/assets/f9f2937e-05e4-4234-887a-bed6b153f78b" />
+<img width="1893" height="870" alt="Screenshot 2026-04-18 033636" src="https://github.com/user-attachments/assets/ddb69c65-cce8-448e-8e91-492f965d5046" />
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
